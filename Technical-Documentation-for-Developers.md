@@ -42,6 +42,7 @@ Registers a mew playable race.
     },
     racial_traits = {}               -- Reserved for future use
   }
+
 ### `rpg.register_class(id, def)`
 Registers a new playable class.
 
@@ -64,6 +65,7 @@ Registers a new playable class.
       spirit = 3
     },
   }
+
 ### `rpg.register_armor_type(id, def)`
 Registers a new armor type.
 
