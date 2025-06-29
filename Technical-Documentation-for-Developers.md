@@ -70,6 +70,7 @@ Registers a new armor type.
 - `def` (table): Class definition table
 
 **Example:**
+
   ```lua
   {
     display_name = "Cloth",
