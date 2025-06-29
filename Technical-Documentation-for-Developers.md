@@ -68,9 +68,6 @@ Registers a new armor type.
 **Parameters:**
 - `id` (string): Unique class ID (e.g., "priest")
 - `def` (table): Class definition table
-
-**Example:**
-
   ```lua
   {
     display_name = "Cloth",
