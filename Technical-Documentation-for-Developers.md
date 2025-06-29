@@ -7,8 +7,9 @@ The LuantiRPG engine is a mod for Luanti that provides a framework for MMORPG ga
 - Character creation workflow
 - Faction-based race system
 ## Registration Functions
+Registration functions provide a way to register definitions.
 ### `rpg.register_race(id, def)`
-Registers a new playable race.
+Registers a mew playable race.
 **Parameters:**
 - `id` (string): Unique race ID (e.g., "human")
 - `def` (table): Race definition table
@@ -16,14 +17,44 @@ Registers a new playable race.
   {
     display_name = "Human",          -- Display name
     faction = "alliance",            -- Faction affiliation
-    starting_coordinates = {x,y,z},  -- Spawn location
-    playable_classes = {"warrior"},  -- Allowed classes
+    starting_coordinates = {         -- Spawn location
+      x = 0,
+      y = 0,
+      z = 0
+    },
+    playable_classes = {             -- Playable classes
+      "priest",
+      "rogue",
+      "warrior",
+      "mage",
+      "warlock",
+      "paladin"
+    },
     base_statistics = {              -- Base stats
       strength = 20,
       agility = 20,
       stamina = 20,
       intellect = 20,
-      spirit = 20
+      spirit = 21
     },
     racial_traits = {}               -- Reserved for future use
+  }
+### `rpg.register_class(id, def)`
+Registers a new playable class.
+**Parameters:**
+- `id` (string): Unique class ID (e.g., "priest")
+- `def` (table): Class definition table
+  ```lua
+  {
+    display_name = "Priest",
+    armor_types = {
+      "cloth"
+    },
+    bonus_statistics = {
+      strength = 0,
+      agility = 0,
+      stamina = 0,
+      intellect = 2,
+      spirit = 3
+    },
   }
