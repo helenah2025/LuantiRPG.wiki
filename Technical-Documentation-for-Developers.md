@@ -14,8 +14,6 @@ Registers a mew playable race.
 **Parameters:**
 - `id` (string): Unique race ID (e.g., "human")
 - `def` (table): Race definition table
-
-**Example:**
   ```lua
   {
     display_name = "Human",          -- Display name
@@ -49,8 +47,6 @@ Registers a new playable class.
 **Parameters:**
 - `id` (string): Unique class ID (e.g., "priest")
 - `def` (table): Class definition table
-
-**Example:**
   ```lua
   {
     display_name = "Priest",
@@ -72,8 +68,6 @@ Registers a new armor type.
 **Parameters:**
 - `id` (string): Unique class ID (e.g., "priest")
 - `def` (table): Class definition table
-
-**Example:**
   ```lua
   {
     display_name = "Cloth",
