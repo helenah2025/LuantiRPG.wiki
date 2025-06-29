@@ -74,9 +74,14 @@ Registers a new armor type.
   }
 
 ### `rpg.register_welcome_message(msg)`
-Registers welcome messages that are sent to the player after character creation.
-The messages can contain placeholders:
+Registers welcome messages that are sent to the player after character creation. The messages can contain placeholders.
+
+**Placeholders:**
 - `{player_name}`: Player's name.
 - `{race}`: Race display name.
 - `{class}`: Class display name.
 - `{level}`: Starting level.
+
+**Example:**
+  ```lua
+  rpg.register_welcome_message("Welcome, {player_name}! You are a {race} {class}.")
