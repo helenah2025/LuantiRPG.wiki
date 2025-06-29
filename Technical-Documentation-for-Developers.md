@@ -10,6 +10,7 @@ The LuantiRPG engine is a mod for Luanti that provides a framework for MMORPG ga
 Registration functions provide a way to register definitions.
 ### `rpg.register_race(id, def)`
 Registers a mew playable race.
+
 **Parameters:**
 - `id` (string): Unique race ID (e.g., "human")
 - `def` (table): Race definition table
@@ -41,6 +42,7 @@ Registers a mew playable race.
   }
 ### `rpg.register_class(id, def)`
 Registers a new playable class.
+
 **Parameters:**
 - `id` (string): Unique class ID (e.g., "priest")
 - `def` (table): Class definition table
