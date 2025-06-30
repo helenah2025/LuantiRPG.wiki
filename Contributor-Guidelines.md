@@ -5,7 +5,6 @@ If you wish to be recognized for your work, **you must attribute your contributi
 ** Add a copyright statement in the **header section** of any file you create or modify:
    ```lua
    -- Copyright (C) 20XX [Your Name] <Your Email Address>
-
-
+   ```
 ** Place this copyright statement **above all license comments** in the file.
 ** Omit this step if you do not require attribution.
