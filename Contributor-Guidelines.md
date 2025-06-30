@@ -41,3 +41,12 @@ All code must be **briefly and clearly commented** to explain its purpose.
 3. Open a **Pull Request (PR)** targeting the ```main``` branch.
    - Link related issues (e.g., ```Closes #123```).
    - Summarize changes in the PR description.
+# 4. Code Review
+  - All PRs will be reviewed by **trusted contributors** with write access.
+  - Reviewers will check for:
+    - Adherence to attribution/commenting rules.
+    - Code correctness and performance.
+    - Consistency with project architecture.
+  - Address review feedback via **new commits** (do not squash until approved).
+# 5. License Agreement
+By contributing, you agree to license your work under the **GNU General Public License Version 3**. Ensure third-party code complies with the **GNU General Public License Version 3**.
