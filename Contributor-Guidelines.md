@@ -25,4 +25,19 @@ All code must be **briefly and clearly commented** to explain its purpose.
 
     -- Bad (redundant):  
     -- Check if 30 seconds passed since last teleport
-    ```  
+    ```
+# 3. Contribution Workflow
+## A. Bug Reports & Feature Requests
+* Submit via **GitHub Issues**. Include:
+  - A clear title (e.g., ```[Bug]: Player stats reset on relog```).
+  - Steps to reproduce (for bugs) or use-case justification (for features).
+  - Luanti/LuantiRPG version and relevant logs.
+## B. Code Submissions
+1. **Fork** the repository and create a **new branch** for your changes.
+2. **Commit rules**:
+  - Use descriptive commit messages (e.g., ```Fix: NPC pathfinding edge-case```).
+  - Ensure all modified files include your **copyright statement** (if attributing).
+  - Verify code has **brief comments** for key sections.
+3. Open a **Pull Request (PR)** targeting the ```main``` branch.
+  - Link related issues (e.g., ```Closes #123```).
+  - Summarize changes in the PR description.
