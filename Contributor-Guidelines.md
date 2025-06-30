@@ -35,9 +35,9 @@ All code must be **briefly and clearly commented** to explain its purpose.
 ## B. Code Submissions
 1. **Fork** the repository and create a **new branch** for your changes.
 2. **Commit rules**:
-  - Use descriptive commit messages (e.g., ```Fix: NPC pathfinding edge-case```).
-  - Ensure all modified files include your **copyright statement** (if attributing).
-  - Verify code has **brief comments** for key sections.
+   - Use descriptive commit messages (e.g., ```Fix: NPC pathfinding edge-case```).
+   - Ensure all modified files include your **copyright statement** (if attributing).
+   - Verify code has **brief comments** for key sections.
 3. Open a **Pull Request (PR)** targeting the ```main``` branch.
-  - Link related issues (e.g., ```Closes #123```).
-  - Summarize changes in the PR description.
+   - Link related issues (e.g., ```Closes #123```).
+   - Summarize changes in the PR description.
